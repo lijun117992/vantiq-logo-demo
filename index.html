@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VANTIQ Automotive Logo</title>
+  <style>
+    :root {
+      --bg: #f5f2ea;
+      --ink: #111111;
+      --muted: #65615a;
+      --line: #d7d0c3;
+      --panel: #fffdf8;
+      --red: #a93428;
+      font-family: Inter, "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 78% 16%, rgba(169, 52, 40, 0.16), transparent 28%), var(--bg);
+      color: var(--ink);
+    }
+
+    .wrap {
+      width: min(1120px, calc(100% - 36px));
+      margin: 0 auto;
+    }
+
+    header {
+      min-height: 48vh;
+      display: grid;
+      align-content: center;
+      padding: 48px 0 28px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .kicker {
+      margin: 0 0 14px;
+      color: var(--red);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(48px, 11vw, 126px);
+      line-height: 0.92;
+      letter-spacing: 0;
+    }
+
+    .intro {
+      max-width: 760px;
+      margin: 22px 0 0;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.72;
+    }
+
+    main {
+      padding: 28px 0 56px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .panel {
+      border: 1px solid var(--line);
+      background: var(--panel);
+      box-shadow: 0 18px 48px rgba(17, 17, 17, 0.08);
+      overflow: hidden;
+    }
+
+    .logo-panel {
+      display: grid;
+      place-items: center;
+      min-height: 520px;
+      padding: 36px;
+      background: #050505;
+    }
+
+    .logo-panel img {
+      width: min(100%, 620px);
+      height: auto;
+      display: block;
+    }
+
+    .copy {
+      padding: 28px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 34px;
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+
+    p {
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    video {
+      display: block;
+      width: 100%;
+      background: #050505;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 40px;
+      padding: 9px 14px;
+      border: 1px solid var(--ink);
+      background: var(--ink);
+      color: white;
+      font-size: 14px;
+      font-weight: 760;
+      text-decoration: none;
+    }
+
+    .btn.secondary {
+      background: transparent;
+      color: var(--ink);
+    }
+
+    footer {
+      padding: 24px 0 40px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+      .logo-panel { min-height: 360px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="kicker">AI Logo Flow / Automotive Identity</p>
+      <h1>VANTIQ</h1>
+      <p class="intro">一个从“高级感汽车 Logo”主题出发的 AI 视觉工作流 Demo：先做多风格探索，再收敛到极简黑白方向，并继续生成 Flow 动画提示词与视频动效。</p>
+    </header>
+
+    <main>
+      <section class="grid">
+        <article class="panel logo-panel">
+          <img src="assets/vantiq-logo.png" alt="VANTIQ automotive logo" />
+        </article>
+
+        <article class="panel">
+          <video src="assets/vantiq-animation.mp4" controls playsinline poster="assets/vantiq-logo.png"></video>
+          <div class="copy">
+            <h2>从方向探索到动效表达</h2>
+            <p>这个 Demo 展示的是一套完整的 AI 设计工作流，而不只是单张图片：风格方向、定稿判断、高清资产、动画提示词和视频验证形成闭环。</p>
+            <p>简历写法：使用 AI Logo Flow 工作流完成汽车品牌 Logo 的多风格探索、定稿与动效提示词设计。</p>
+            <div class="actions">
+              <a class="btn" href="assets/vantiq-logo.png">下载 Logo</a>
+              <a class="btn secondary" href="assets/vantiq-logo-directions.pdf">查看方案 PDF</a>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      VANTIQ Automotive Logo Demo
+    </footer>
+  </div>
+</body>
+</html>
